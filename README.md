@@ -46,3 +46,7 @@ pnpm build
 ```sh
 pnpm lint
 ```
+
+## License
+
+[license](LICENSE)
